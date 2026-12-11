@@ -8,7 +8,7 @@ see from head-mounted video, working alongside developmental psychologists.
 
 - 🔭 Event cameras: recurrent detection ([ReYOLOv8](https://github.com/silvada95/ReYOLOv8)),
   architecture search ([Chimera](https://github.com/silvada95/Chimera)),
-  deployment on the BrainChip Akida neuromorphic processor
+  deployment on the BrainChip Akida neuromorphic processor ([AICAS24](https://ieeexplore.ieee.org/document/10595906))
 - 🏆 1st place, ITU AI for Good ML Challenge (2024); 3rd place and special award,
   AICAS Pedestrian Detection Challenge on Akida (2024)
 - 🔌 Background in digital hardware: asynchronous circuits and FPGA design (MSc, ITA)
