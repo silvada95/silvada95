@@ -14,4 +14,4 @@ see from head-mounted video, working alongside developmental psychologists.
 - 🔌 Background in digital hardware: asynchronous circuits and FPGA design (MSc, ITA)
 
 [Google Scholar](https://scholar.google.com/citations?user=YYs-1_UAAAAJ) ·
-[Hugging Face](https://huggingface.co/diegosilvayork) · [LinkedIn](https://www.linkedin.com/in/dasilva95/)
+[LinkedIn](https://www.linkedin.com/in/dasilva95/)
